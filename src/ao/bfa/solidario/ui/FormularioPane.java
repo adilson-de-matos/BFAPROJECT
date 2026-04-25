@@ -88,7 +88,7 @@ public class FormularioPane extends BorderPane {
      * Chamado por MainApp para cada membro da equipa.
      * A ordem de inserção define a ordem na lista lateral.
      */
-    public void registarSecao(Secao secao) {
+   public void registarSecao(Secao secao) {
         String nome = secao.getNome();
         if (secoes.containsKey(nome)) {
             // Substituir placeholder se já existir
@@ -101,7 +101,7 @@ public class FormularioPane extends BorderPane {
         // Se é a primeira, activar
         if (secaoActiva == null) navegarPara(nome);
     }
-
+   
     /**
      * Define a candidatura que está a ser editada.
      * Carrega os dados em todos os painéis registados.
@@ -401,7 +401,7 @@ public class FormularioPane extends BorderPane {
         registarSecao(new SecaoPlaceholderPane("C - Descrição da Organização",
                 "Pessoa 3 implementa esta secção.\nClasse: SecaoCPane"));
         registarSecao(new SecaoPlaceholderPane("D - Colaboradores e Liderança",
-                "Pessoa 4 implementa esta secção.\nClasse: SecaoDPane"));
+               "Pessoa 4 implementa esta secção.\nClasse: SecaoDPane"));
         registarSecao(new SecaoPlaceholderPane("E - Experiência e Resultados",
                 "Pessoa 4 implementa esta secção.\nClasse: SecaoEPane"));
         registarSecao(new SecaoPlaceholderPane("F - Questões Financeiras",

@@ -26,7 +26,7 @@ public interface Secao {
      * Valida os campos obrigatórios e formatos.
      * @return null se tudo OK; string com a mensagem de erro caso contrário
      */
-    String validar();
+    //String validar();
 
     /**
      * Lê os valores dos campos e actualiza o objecto Candidatura fornecido.
@@ -40,4 +40,14 @@ public interface Secao {
      * @param candidatura objecto com os dados a exibir
      */
     void carregarDados(Candidatura candidatura);
+    
+    
+    
+    
+    
+    /**
+     * Validação opcional (por defeito não bloqueia)
+     */
+      String  validar();    
+    
 }

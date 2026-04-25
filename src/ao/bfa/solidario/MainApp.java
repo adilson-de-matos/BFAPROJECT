@@ -4,6 +4,10 @@ import ao.bfa.solidario.model.Candidatura;
 import ao.bfa.solidario.service.GerenciadorArquivo;
 import ao.bfa.solidario.ui.FormularioPane;
 import ao.bfa.solidario.ui.PaginaInicialPane;
+import ao.bfa.solidario.ui.secoes.SecaoDPane;
+import ao.bfa.solidario.ui.secoes.SecaoEPane;
+import ao.bfa.solidario.ui.secoes.SecaoHPane;
+import ao.bfa.solidario.ui.secoes.SecaoIPane;
 // ============================================================
 // IMPORTS DAS SECÇÕES — descomente quando integrar cada uma:
 // ============================================================
@@ -131,10 +135,10 @@ public class MainApp extends Application {
         // formulario.registarSecao(new SecaoCPane());
 
         // --- Pessoa 4 ---
-        // formulario.registarSecao(new SecaoDPane());
-        // formulario.registarSecao(new SecaoEPane());
-        // formulario.registarSecao(new SecaoHPane());
-        // formulario.registarSecao(new SecaoIPane());
+        formulario.registarSecao(new SecaoDPane());
+        formulario.registarSecao(new SecaoEPane());
+        formulario.registarSecao(new SecaoHPane());
+        formulario.registarSecao(new SecaoIPane());
 
         // --- Pessoa 5 ---
         // formulario.registarSecao(new SecaoFPane());

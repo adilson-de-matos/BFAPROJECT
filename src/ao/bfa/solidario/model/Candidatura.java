@@ -108,6 +108,22 @@ public class Candidatura implements Serializable {
 
     // =========================================================================
     // SECÇÃO D — Colaboradores e Liderança  (Pessoa 4)
+    private String nomeResponsavel;
+    private String cargoResponsavel;
+    private String responsabilidades;
+
+    private String mesInicio;
+    private int anoInicio;
+
+    private String qualificacoes;
+
+    private int numeroColaboradores;
+    private int numeroVoluntarios;
+    
+    // =========================
+    // SECÇÃO E (AQUI ESTÁ O TEU ERRO CORRIGIDO)
+    // =========================
+
     // =========================================================================
     private String responsavelGestao;    // max 150 palavras
     private String mesInicioD;
@@ -121,9 +137,10 @@ public class Candidatura implements Serializable {
     // =========================================================================
     // SECÇÃO E — Experiência e Resultados Passados  (Pessoa 4)
     // =========================================================================
-    private String impactoCriancas;      // max 300 palavras
-    private String impactoBeneficiariosIndiretos; // max 300 palavras
-    private String estrategiaComunicacao; // max 200 palavras
+        private String impactoCriancas;
+       private String impactoBeneficiariosIndiretos;
+        private String estrategiaComunicacao;
+
 
     // =========================================================================
     // SECÇÃO F — Questões Financeiras  (Pessoa 5)
@@ -287,14 +304,38 @@ public class Candidatura implements Serializable {
     public void setNumColaboradoresTempoParcial(int v) { this.numColaboradoresTempoParcial = v; }
     public int getNumVoluntarios() { return numVoluntarios; }
     public void setNumVoluntarios(int v) { this.numVoluntarios = v; }
+    
+
+    
+    
 
     // Secção E
-    public String getImpactoCriancas() { return impactoCriancas; }
-    public void setImpactoCriancas(String v) { this.impactoCriancas = v; }
-    public String getImpactoBeneficiariosIndiretos() { return impactoBeneficiariosIndiretos; }
-    public void setImpactoBeneficiariosIndiretos(String v) { this.impactoBeneficiariosIndiretos = v; }
-    public String getEstrategiaComunicacao() { return estrategiaComunicacao; }
-    public void setEstrategiaComunicacao(String v) { this.estrategiaComunicacao = v; }
+    
+   // GETTERS / SETTERS
+
+    public String getImpactoCriancas() {
+    return impactoCriancas;
+    }
+
+    public void setImpactoCriancas(String impactoCriancas) {
+    this.impactoCriancas = impactoCriancas;
+    }
+
+    public String getImpactoBeneficiariosIndiretos() {
+    return impactoBeneficiariosIndiretos;
+    }
+
+    public void setImpactoBeneficiariosIndiretos(String impactoBeneficiariosIndiretos) {
+    this.impactoBeneficiariosIndiretos = impactoBeneficiariosIndiretos;
+    }
+
+    public String getEstrategiaComunicacao() {
+    return estrategiaComunicacao;
+    }
+
+    public void setEstrategiaComunicacao(String estrategiaComunicacao) {
+    this.estrategiaComunicacao = estrategiaComunicacao;
+    }
 
     // Secção F
     public double getReceitaAnual2021() { return receitaAnual2021; }
